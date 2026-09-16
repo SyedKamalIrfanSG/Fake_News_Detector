@@ -22,7 +22,7 @@ function AdminDashboard() {
   const fetchDashboard = async () => {
     try {
       const response = await fetch(
-        "https://fnd-1.onrender.com/admin/dashboard"
+        "https://fnd-87r4.onrender.com/admin/dashboard"
       );
 
       const data = await response.json();

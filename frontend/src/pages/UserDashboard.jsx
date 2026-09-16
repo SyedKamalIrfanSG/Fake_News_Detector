@@ -34,7 +34,7 @@ function UserDashboard() {
   const loadDashboard = async () => {
     try {
       const response = await fetch(
-        `https://fnd-1.onrender.com/dashboard/${user.id}`
+        `https://fnd-87r4.onrender.com/dashboard/${user.id}`
       );
 
       const data = await response.json();
@@ -58,7 +58,7 @@ function UserDashboard() {
 
     try {
       const response = await fetch(
-        "https://fnd-1.onrender.com/predict",
+        "https://fnd-87r4.onrender.com/predict",
         {
           method: "POST",
           headers: {

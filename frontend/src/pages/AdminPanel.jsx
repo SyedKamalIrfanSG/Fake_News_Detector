@@ -19,7 +19,7 @@ function AdminPanel() {
       setLoading(true);
 
       const res = await fetch(
-        "https://fnd-1.onrender.com/admin/users"
+        "https://fnd-87r4.onrender.com/admin/users"
       );
 
       if (!res.ok) {
@@ -47,7 +47,7 @@ function AdminPanel() {
   const toggleBlock = async (id) => {
     try {
       await fetch(
-        `https://fnd-1.onrender.com/admin/toggle-status/${id}`,
+        `https://fnd-87r4.onrender.com/admin/toggle-status/${id}`,
         {
           method: "PUT",
         }
@@ -65,7 +65,7 @@ function AdminPanel() {
   const toggleRole = async (id) => {
     try {
       await fetch(
-        `https://fnd-1.onrender.com/admin/toggle-role/${id}`,
+        `https://fnd-87r4.onrender.com/admin/toggle-role/${id}`,
         {
           method: "PUT",
         }

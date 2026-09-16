@@ -20,7 +20,7 @@ function Register() {
     }
 
     try {
-      const response = await fetch("https://fnd-1.onrender.com/register", {
+      const response = await fetch("https://fnd-87r4.onrender.com/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
